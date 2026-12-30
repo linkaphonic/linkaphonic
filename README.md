@@ -12,10 +12,10 @@
 
 
 
-  　tiffany  ﹔    any    
+  　pasha  ﹔    any    
 
 
-　int  𓏺　 𝖼 + 𝗁　𝖿𝗋𝖾𝖾𝗅𝗒 !　𓏺　hi im chill i swear!
+　int  𓏺　 𝖼 + 𝗁　𝖿𝗋𝖾𝖾𝗅𝗒 
 
 
 ⸝⸝
