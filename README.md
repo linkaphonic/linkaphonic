@@ -21,8 +21,8 @@
 
 
   
-   [book](https://lapdog.atabook.org/)           ﹔            [strawpage](https://itwillbeokaysoon.straw.page)
-
+   [book](https://lapdog.atabook.org/)           ﹔            [strawpage] ,,, wip
+   
  
 
 
