@@ -21,7 +21,7 @@
 
 
   
-   [book](https://lapdog.atabook.org/)           ﹔            [strawpage] ,,, wip
+   [book](https://lapdog.atabook.org/)           ﹔            [strawpage](https://offdamaryj.straw.page)
    
  
 
