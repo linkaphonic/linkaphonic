@@ -2,8 +2,6 @@
 
 <div align="center">
 
-  ![](https://komarev.com/ghpvc/?username=srupslurp&color=grey)
-  
 
 <div align="center">
 
@@ -12,7 +10,7 @@
 
 
 
-  　pasha  ﹔    any    
+  　pasha     
 
 
 　int  𓏺　 𝖼 + 𝗁　𝖿𝗋𝖾𝖾𝗅𝗒 
@@ -23,7 +21,7 @@
 
 
   
-   [fluff](https://fluffle.cc/d09b4hefqdzwvmus)            ﹔            [strawpage](https://itwillbeokaysoon.straw.page)
+   [book](https://lapdog.atabook.org/)           ﹔            [strawpage](https://itwillbeokaysoon.straw.page)
 
  
 
